@@ -1,9 +1,9 @@
 cask "kition" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.2026123007"
-  sha256 arm:   "beae664356c28bbbc2be683c466ccb236c19f0897bcac599888544985e17c2ee",
-         intel: "c5708dc499ab9613283811dc47b3cde412507748268f1eb53cfc0f41ebb41fbd"
+  version "0.2.2027010117"
+  sha256 arm:   "bf0c4af0db407de635cf791e21b329c501c2380defba393d2e32a87874de32d4",
+         intel: "f5c48805681a0968cd51c479f8f8861406b3c25e8c9d8137fffc5579568fe34c"
 
   url "https://github.com/KitionAI/kition/releases/download/v#{version}/Kition-#{version}-macos-#{arch}.dmg"
   name "Kition"
